@@ -69,6 +69,6 @@ scrape_configs:
   - job_name: "temper"
     scrape_interval: 60s
     static_configs:
-      - targets: ["amber.cabronita.com:8001"]
+      - targets: ["temper.cabronita.com:8001"]
         labels:
           sensor: "office"
