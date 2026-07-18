@@ -5,6 +5,7 @@
     name:
       - '@Xfce'
       - xrdp
+      - xorgxrdp
     state: present
 
 - name: Enable xrdp service
