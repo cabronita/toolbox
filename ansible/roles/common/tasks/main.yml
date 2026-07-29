@@ -53,9 +53,6 @@
 - name: Disable SELinux
   ansible.posix.selinux:
     state: disabled
-  #when:
-  #  - ansible_selinux.status is defined
-  #  - ansible_selinux.status != "disabled"
   tags: selinux
 
 - name: Deploy custom.sh
