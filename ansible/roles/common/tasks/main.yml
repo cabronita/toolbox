@@ -50,6 +50,11 @@
     cmd: nmcli radio wifi off
   when: "'enabled' in wifi_state.stdout"
 
+- name: Install dependancy for disabling SELinux
+  ansible.builtin.package:
+    name: python3-libselinux
+  tags: selinux
+
 - name: Disable SELinux
   ansible.posix.selinux:
     state: disabled
