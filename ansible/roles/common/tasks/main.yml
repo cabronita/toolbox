@@ -86,6 +86,7 @@
       - netcat
       - net-tools
       - pciutils
+      - pwgen
       - python3.12
       - python3.12-pip
       - python3-requests
@@ -95,6 +96,7 @@
       - sysstat
       - tar
       - tmux
+      - traceroute
       - tuned
       - unzip
       - vim-enhanced
