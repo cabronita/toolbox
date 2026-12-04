@@ -6,4 +6,4 @@
 
 - name: Rebuild grub
   ansible.builtin.command:
-    cmd: grub2-mkconfig -o /boot/grub2/grub.cfg
+    cmd: grub2-mkconfig --update-bls-cmdline -o /boot/grub2/grub.cfg
