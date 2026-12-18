@@ -92,11 +92,13 @@
       - python3-requests
       - rsync
       - screen
+      - smartmontools
       - sshpass
       - sysstat
       - tar
       - tmux
       - traceroute
+      - tcpdump
       - tuned
       - unzip
       - vim-enhanced
