@@ -89,7 +89,7 @@ def get_json(url):
 def get_servers(all=False):
     """
     Return list of server codes
-    :param all: Include Xbox servers
+    :param all: Include load test and Xbox servers
     """
     servers = []
     logger.info(f"Getting servers")
@@ -98,7 +98,7 @@ def get_servers(all=False):
             if all:
                 servers.append(item['ServerCode'])
             else:
-                if not item['ServerCode'].startswith('xbx'):
+                if not item['ServerCode'].startswith(('ku', 'xbx')):
                     servers.append(item['ServerCode'])
     return servers
 
